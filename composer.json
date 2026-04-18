@@ -1,0 +1,9 @@
+{
+    "name": "contensio/plugin-gtag",
+    "description": "Google Analytics / GTM plugin for Contensio — respects Cookie Consent when active.",
+    "type": "contensio-plugin",
+    "license": "MIT",
+    "require": { "php": "^8.2", "contensio/core": "^2.0" },
+    "autoload": { "psr-4": { "Contensio\\Plugins\\Gtag\\": "src/" } },
+    "extra": { "contensio": { "providers": ["Contensio\\Plugins\\Gtag\\GtagServiceProvider"] } }
+}
