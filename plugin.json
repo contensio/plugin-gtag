@@ -1,10 +1,18 @@
 {
-    "name": "Google Analytics",
-    "slug": "gtag",
-    "version": "1.0.0",
+    "name": "contensio/plugin-gtag",
+    "label": "Google Analytics",
     "description": "Add GA4 or GTM tracking from settings. Automatically respects the Cookie Consent plugin when active.",
     "author": "Contensio",
     "author_url": "https://contensio.com",
-    "requires_contensio": "2.0.0",
-    "provider": "Contensio\\Plugins\\Gtag\\GtagServiceProvider"
+    "version": "1.0.0",
+    "provider": "Contensio\\Plugins\\Gtag\\GtagServiceProvider",
+    "autoload": {
+        "psr-4": {
+            "Contensio\\Plugins\\Gtag\\": "src/"
+        }
+    },
+    "requires": {
+        "cms": "^0.1"
+    },
+    "removable": true
 }
