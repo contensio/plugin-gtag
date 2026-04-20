@@ -14,13 +14,13 @@
 </div>
 @endif
 
-<form method="POST" action="{{ route('gtag.settings.update') }}">
+<form method="POST" action="{{ route('contensio-gtag.settings.update') }}">
 @csrf
 <div class="space-y-6 max-w-2xl">
 
     <div class="bg-white rounded-xl border border-gray-200 p-6 space-y-4">
         <h2 class="text-base font-bold text-gray-900">Tracking ID</h2>
-        <p class="text-sm text-gray-500 -mt-2">Enter either a GA4 ID or a GTM container ID — not both. GTM takes priority if both are set.</p>
+        <p class="text-sm text-gray-500 -mt-2">Enter either a GA4 ID or a GTM container ID - not both. GTM takes priority if both are set.</p>
 
         <div>
             <label class="block text-sm font-medium text-gray-700 mb-1">GA4 Measurement ID</label>

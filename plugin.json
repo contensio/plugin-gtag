@@ -4,7 +4,7 @@
     "description": "Add GA4 or GTM tracking from settings. Automatically respects the Cookie Consent plugin when active.",
     "author": "Contensio",
     "author_url": "https://contensio.com",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "provider": "Contensio\\Plugins\\Gtag\\GtagServiceProvider",
     "autoload": {
         "psr-4": {

@@ -1,6 +1,6 @@
 @php $active = \Contensio\Plugins\Gtag\Support\GtagConfig::isConfigured(); @endphp
 
-<a href="{{ route('gtag.settings') }}"
+<a href="{{ route('contensio-gtag.settings') }}"
    class="group flex flex-col gap-3 rounded-xl border border-gray-200 bg-white p-5 hover:shadow-sm transition-all">
 
     <div class="flex items-start justify-between">

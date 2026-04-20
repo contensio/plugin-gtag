@@ -1,11 +1,11 @@
 # Google Analytics
 
-Adds Google Analytics 4 (GA4) or Google Tag Manager (GTM) tracking to every public page in Contensio. Configured entirely from the admin — no theme editing required.
+Adds Google Analytics 4 (GA4) or Google Tag Manager (GTM) tracking to every public page in Contensio. Configured entirely from the admin - no theme editing required.
 
 **Features:**
-- GA4 (`G-XXXXXXXXXX`) or GTM (`GTM-XXXXXXX`) — enter one, not both
+- GA4 (`G-XXXXXXXXXX`) or GTM (`GTM-XXXXXXX`) - enter one, not both
 - GTM takes priority when both are set
-- Optional **Cookie Consent integration** — waits for visitor consent before loading GA4
+- Optional **Cookie Consent integration** - waits for visitor consent before loading GA4
 - Optional **IP anonymization** for GA4
 - Admin settings card in the Settings hub
 
@@ -54,17 +54,17 @@ Settings are stored in the core `settings` table (`module = plugin_gtag, setting
 
 When a GTM ID is configured, the plugin injects the standard GTM snippet:
 
-- **`contensio/frontend/head`** — the `<script>` loader
-- **`contensio/frontend/body-start`** — the `<noscript>` iframe fallback
+- **`contensio/frontend/head`** - the `<script>` loader
+- **`contensio/frontend/body-start`** - the `<noscript>` iframe fallback
 
-GTM does not interact with the Cookie Consent plugin — manage consent inside GTM itself using built-in consent mode.
+GTM does not interact with the Cookie Consent plugin - manage consent inside GTM itself using built-in consent mode.
 
 ### GA4 mode
 
 When only a GA4 ID is configured:
 
-- **Without consent gating** — standard `gtag.js` async script + config call in `<head>`
-- **With consent gating** (default) — a deferred loader that fires when consent is given:
+- **Without consent gating** - standard `gtag.js` async script + config call in `<head>`
+- **With consent gating** (default) - a deferred loader that fires when consent is given:
 
 ```javascript
 // Loads immediately if already accepted

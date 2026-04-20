@@ -1,7 +1,7 @@
 <?php
 
 /**
- * Google Analytics — Contensio plugin.
+ * Google Analytics - Contensio plugin.
  * https://contensio.com
  *
  * @copyright   Copyright (c) 2026 Iosif Gabriel Chimilevschi
@@ -16,13 +16,15 @@ use Illuminate\Support\ServiceProvider;
 
 class GtagServiceProvider extends ServiceProvider
 {
+    protected string $ns = 'contensio-gtag';
+
     public function boot(): void
     {
-        $this->loadViewsFrom(__DIR__ . '/../resources/views', 'gtag');
+        $this->loadViewsFrom(__DIR__ . '/../resources/views', $this->ns);
         $this->loadRoutesFrom(__DIR__ . '/../routes/web.php');
 
         Hook::add('contensio/admin/settings-cards', function (): string {
-            return view('gtag::partials.settings-hub-card')->render();
+            return view($this->ns . '::partials.settings-hub-card')->render();
         });
 
         Hook::add('contensio/frontend/head', function (): string {
@@ -34,7 +36,7 @@ class GtagServiceProvider extends ServiceProvider
             if (! $c['ga4_id'] && ! $c['gtm_id']) {
                 return '';
             }
-            return view('gtag::partials.head', compact('c'))->render();
+            return view($this->ns . '::partials.head', compact('c'))->render();
         });
 
         Hook::add('contensio/frontend/body-start', function (): string {
@@ -46,7 +48,7 @@ class GtagServiceProvider extends ServiceProvider
             if (! $gtm) {
                 return '';
             }
-            return view('gtag::partials.body-start', ['gtm' => $gtm])->render();
+            return view($this->ns . '::partials.body-start', ['gtm' => $gtm])->render();
         });
     }
 }

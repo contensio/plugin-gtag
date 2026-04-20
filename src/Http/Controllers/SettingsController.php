@@ -1,7 +1,7 @@
 <?php
 
 /**
- * Google Analytics — Contensio plugin.
+ * Google Analytics - Contensio plugin.
  * https://contensio.com
  *
  * @copyright   Copyright (c) 2026 Iosif Gabriel Chimilevschi
@@ -18,7 +18,7 @@ class SettingsController extends Controller
 {
     public function edit()
     {
-        return view('gtag::admin.settings', ['config' => GtagConfig::all()]);
+        return view('contensio-gtag::admin.settings', ['config' => GtagConfig::all()]);
     }
 
     public function update(Request $request)

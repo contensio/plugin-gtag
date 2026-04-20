@@ -1,7 +1,7 @@
 <?php
 
 /**
- * Google Analytics — Contensio plugin.
+ * Google Analytics - Contensio plugin.
  * https://contensio.com
  *
  * @copyright   Copyright (c) 2026 Iosif Gabriel Chimilevschi
